@@ -1,12 +1,12 @@
 module go.elara.ws/translate
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/pelletier/go-toml/v2 v2.0.6
 	github.com/urfave/cli/v2 v2.23.7
 	go.elara.ws/logger v0.0.0-20230421022458-e80700db2090
-	golang.org/x/text v0.6.0
+	golang.org/x/text v0.39.0
 )
 
 require (
